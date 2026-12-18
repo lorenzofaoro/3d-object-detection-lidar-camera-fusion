@@ -1,0 +1,30 @@
+# KITTI-360 is not redistributed: keep the data out of the repo
+data/
+KITTI-360/
+KITTI 360/
+*.bin
+*.xml
+data_2d_raw/
+data_3d_raw/
+data_3d_bboxes/
+calibration/
+
+# Checkpoints
+*.pth
+*.pt
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Inference outputs (contain KITTI-360 data)
+*.pkl

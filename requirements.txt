@@ -1,0 +1,7 @@
+# Notebook tested on Google Colab (Python 3.12, GPU runtime)
+torch
+torchvision
+numpy
+matplotlib
+pillow
+tqdm
